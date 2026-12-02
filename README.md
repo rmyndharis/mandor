@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/dependencies-0-brightgreen" alt="Zero dependencies">
   <img src="https://img.shields.io/badge/license-MIT-111111" alt="MIT">
   <img src="https://img.shields.io/github/stars/rmyndharis/mandor?style=social" alt="GitHub Stars">
-  <a href="https://buymeacoffee.com/rmyndharis"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee"></a>
+  <a href="https://github.com/sponsors/rmyndharis"><img src="https://img.shields.io/badge/GitHub_Sponsors-support-EA4AAA?logo=githubsponsors&logoColor=white" alt="GitHub Sponsors"></a>
 </p>
 
 > **Read [Before you start](#before-you-start) first.** Every worker runs in a sandbox, its tool's own for Codex and Antigravity and a `sandbox-exec` profile from mandor for ZCode, and mandor's own writes into a worktree (checkout, clean, apply and removal) run under `sandbox-exec` too, so it runs on macOS only. The Claude Code session that leads must have its own Bash sandbox turned off.
@@ -298,9 +298,9 @@ Report a security problem privately, as [SECURITY.md](SECURITY.md) describes. Re
 
 ## Support
 
-If mandor saves you review time, you can support its development by buying me a coffee.
+If mandor saves you review time, you can support its development through GitHub Sponsors.
 
-<a href="https://buymeacoffee.com/rmyndharis"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="50"/></a>
+<a href="https://github.com/sponsors/rmyndharis"><img src="https://img.shields.io/badge/Sponsor_on_GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub"></a>
 
 ## License
 
